@@ -7,3 +7,5 @@ runners umatix provides.
   no names of customers, no notes about the platform's internals.
 - A step must work with what the runner provides (see the README) and must need no secret from the calling repo.
 - Test a change with the cases under `testdata/`.
+- Changes go by pull request with a review, never directly to `main`.
+- Release tags are immutable. A change gets a new tag; a tag is never moved.
